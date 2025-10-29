@@ -1,0 +1,10 @@
+
+ body {
+  background-image: url("images/booklogo.avif"); 
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  min-height: 100vh; 
+  font-family:cursive !important;
+  font-weight: 600;
+}
