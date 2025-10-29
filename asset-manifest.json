@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/BookFinder/static/css/main.a6fb83a1.css",
+    "main.js": "/BookFinder/static/js/main.7b7f3ea7.js",
+    "static/js/453.bb489466.chunk.js": "/BookFinder/static/js/453.bb489466.chunk.js",
+    "static/media/fa-solid-900.woff2": "/BookFinder/static/media/fa-solid-900.8ae0d37556ff1e685de2.woff2",
+    "static/media/fa-brands-400.woff2": "/BookFinder/static/media/fa-brands-400.1c5c7716b05754cb4eab.woff2",
+    "static/media/booklogo.avif": "/BookFinder/static/media/booklogo.f44fc889b10ad34bacf6.avif",
+    "static/media/fa-regular-400.woff2": "/BookFinder/static/media/fa-regular-400.6f05ca9ab7b5345dbc07.woff2",
+    "static/media/fa-v4compatibility.woff2": "/BookFinder/static/media/fa-v4compatibility.e4340c52a50e727c6afa.woff2",
+    "index.html": "/BookFinder/index.html",
+    "main.a6fb83a1.css.map": "/BookFinder/static/css/main.a6fb83a1.css.map",
+    "main.7b7f3ea7.js.map": "/BookFinder/static/js/main.7b7f3ea7.js.map",
+    "453.bb489466.chunk.js.map": "/BookFinder/static/js/453.bb489466.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a6fb83a1.css",
+    "static/js/main.7b7f3ea7.js"
+  ]
+}
