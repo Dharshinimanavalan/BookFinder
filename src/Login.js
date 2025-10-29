@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import './Login.css';
-import { Col,Row } from "reactstrap";
 
 
 function Login({ onLogin }) {
@@ -23,10 +22,6 @@ function Login({ onLogin }) {
   return (
     <div className="d-flex flex-column align-items-center mt-5 ">
       <h2 style={{ color: "white" }} > Discover Your Next Read</h2>
-      <Row>
-
-<Col md="12" className="p-5">
-
       <form
         onSubmit={handleLogin}
         className="p-3 border rounded"
@@ -56,8 +51,6 @@ function Login({ onLogin }) {
           <i className="fas fa-sign-in-alt me-2"></i> Login
         </button>
       </form>
-      </Col>
-      </Row>
     </div>
   );
 }
